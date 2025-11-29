@@ -1,0 +1,22 @@
+Telegram UserBot Observer Loyihasi Tuzilishi
+============================================
+
+.
+├── telegram_userbot.py      # Asosiy UserBot skripti
+├── init_db.py              # Ma'lumotlar bazasini yaratuvchi skript
+├── userbot_data.db         # SQLite ma'lumotlar bazasi (generatsiya qilingan)
+├── README.md               # Loyiha hujjatlari
+└── requirements.txt        # Kerakli paketlar
+
+Skript tavsifi:
+- telegram_userbot.py: Telegram UserBot funksiyalari, xabarlarni kuzatish, tahlil qilish
+- init_db.py: Ma'lumotlar bazasini ishga tushirish
+- userbot_data.db: Barcha kuzatilgan xabarlarning saqlanish joyi
+- README.md: Loyiha hujjatlari
+- requirements.txt: Loyiha uchun kerakli Python paketlari
+
+Funksionallik:
+1. Yangi xabarlarni kuzatish
+2. Tahrirlangan xabarlarni aniqlash
+3. Xabarlarni tahlil qilish (joriylik, vaqt, vazifa)
+4. Ma'lumotlarni SQLite bazasiga saqlash
